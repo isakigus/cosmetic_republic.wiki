@@ -1,5 +1,7 @@
 _Nota: no usar plurales para los nombres_
 
+## Entidades
+
 1. Producto
    * id (int)
    * nombre (String)
@@ -28,7 +30,7 @@ _Nota: no usar plurales para los nombres_
    * nombre (String)
 
 
-queries:
+## Queries
 
  1. select product from Product where name like 'input' 
 
@@ -36,13 +38,13 @@ queries:
 
     select product from Product where categoria_cosmetica like 'input'
 
-   -> subquery or join con 3.1
+      -> subquery or join con 3.1
 
  2. select ingrediente from Ingrediente where name like 'input'
 
     select ingrediente from Ingrediente where propieda_cosmetica like 'input'
 
-   -> subquery or join con 3.2
+      -> subquery or join con 3.2
 
  3. select receta from Receta where product_id like 'input' <- sacamos ingredientes ratio con ingredientes
     
