@@ -4,7 +4,7 @@ Flow de creación de ramas de git
 2. Hacer los commits sobre esta rama hasta que el trabajo finalizado
 3. Crear PR de la rama del issue hacia develop
 
-Que se considera finalizado
+¿Qué se considera finalizado?
 
 1. Código que funcione y probado.
 2. Tests hechos si procede
