@@ -1,4 +1,5 @@
 _Nota: no usar plurales para los nombres_
+_FK: Foreing Key_
 
 ## Entidades
 
