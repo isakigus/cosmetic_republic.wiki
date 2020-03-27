@@ -1,104 +1,102 @@
 _Nota: no usar plurales para los nombres_
+
 _FK: Foreing Key_
 
 ## Entidades
 
 1. Producto
-   * id (int)
-   * nombre (String)
-   * imagen (String) no seria mejor blob?.
-   * propiedadCosmetica(object, N) one to many
-   * categoriaCosmetica(object, 1) FK
-   * comentario:String
-   * peso:double
-   * ingredientes:List<Ingrediente>
-   * etiqueta:Etiqueta
-   * receta:Receta
+   * id:int
+   * nombre:String
+   * imagen:String  no seria mejor blob?(depende si queremos guardar o no las imagenes en la bbdd).
+   * propiedadCosmetica:List<PropiedadCosmetica> 
+   * categoriaCosmetica:CategoriaCosmetica 
+   * comentario:String <- qué es comentario? los usuarios van a comentar el producto?
+   * peso:double <- que unidades?
+   * ingredientes:List<Ingrediente> <- (yo meteria esto en receta, asi se desacoplan las entidades)
+   * etiqueta:Etiqueta (esta entidad no está creada)
+   * receta:Receta <- receta ya tiene producto no sería necesario
   
 2. Ingrediente
-   * id (int)
-   * nombre (String)
-   * imagen (String)No hace falta.
-   * propiedadCosmetica(object, N) one to many
-   * peso:double
-   * comentario:String
-   * precio:double
-   * tienda:Tienda
+   * id:int
+   * nombre:String
+   * imagen:String (No hace falta.)
+   * propiedadCosmetica:List<PropiedadCosmetica> 
+   * peso:double  <- que unidades?
+   * comentario:String <- qué es comentario?
+   * precio:double <- solo 1 precio?
+   * tienda:Tienda <- solo 1 tienda?
    
 3. Receta 
-   * id (int)
+   * id:int
    * producto(Object, 1) FK
-   * ratio (String) (ingrediente en gramos por cada 1000g)
-   * ingrediente(Object, 1) FK (Creo que no hace falta, ya tiene el producto que        lleva los ingredientes)
-   * pesoTotal:double
-   * costeTotal:double
+   * ingrediente(Object, 1) FK (Creo que no hace falta, ya tiene el producto que lleva los ingredientes)
+   * peso:double
+   * coste:double
 
 4. PropiedadCosmetica
-   * id (int)
-   * nombre (String)
+   * id:int
+   * nombre:String
 
-5. CategoriCosmetica
-   * id (int)
-   * nombre (String)
+5. CategoriaCosmetica
+   * id:int
+   * nombre:String
 
 6. Tienda
-   * id (int)
-   * nombre (String)
-
-7. Aceite
-   *  id:int
+   * id:int
    * nombre:String
-   * propiedadCosmetica:List<PropiedadCosmetica>
-   * comentario:String
-   * peso:double
+   * ingrediente:List<ingrediente> 
+   * precio:List<precio> <- precio ingrediente relación temporal
 
-8. Colorante
+7. Aceite (no es un producto? o ingrdiente?)
    * id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
    * comentario:String
    * peso:double
-   * color:String
 
-9. Alcali
+8. Colorante (no es un ingrediente?)
    * id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
-   * peso:double
    * comentario:String
-
-10. PrincipioActivo
-   *  id:int
-   * nombre:String
-   * propiedadCosmetica:List<PropiedadCosmetica>
    * peso:double
-   * comentario:String
-   * solubleEn:String
+   * color:String <- (no es una propiedad cosmética?)
 
-11. Aroma
-   *  id:int
-   * nombre:String
-   * propiedadCosmetica:List<PropiedadCosmetica>
-   * peso:double
-   * comentario:String
-
-12. AceiteEsencial
+9. Alcali (no es un ingrediente?)
    * id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
    * peso:double
    * comentario:String
 
-13. Sinergia
+10. PrincipioActivo (no es un ingrediente?)
+   * id:int
+   * nombre:String
+   * propiedadCosmetica:List<PropiedadCosmetica>
+   * peso:double
+   * comentario:String
+   * solubleEn:String  <- (no es una propiedad cosmética?)
+ 
+11. Aroma (no es un ingrediente?)
+   * id:int
+   * nombre:String
+   * propiedadCosmetica:List<PropiedadCosmetica>
+   * peso:double (los aromas pesan??)
+   * comentario:String
+
+12. AceiteEsencial (no es un ingrediente?)
+   * id:int
+   * nombre:String
+   * propiedadCosmetica:List<PropiedadCosmetica>
+   * peso:double
+   * comentario:String
+
+13. Sinergia (no es un producto?)
    * id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
    * comentario:String
    * componentes:List<Ingredientes>
-
-
-  
-
 
 
 ## Queries
