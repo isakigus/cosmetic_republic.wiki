@@ -67,7 +67,7 @@ _Nota: no usar plurales para los nombres_
    * comentario:String
 
 10. PrincipioActivo
-   * id:int
+   *  id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
    * peso:double
@@ -75,7 +75,7 @@ _Nota: no usar plurales para los nombres_
    * solubleEn:String
 
 11. Aroma
-   * id:int
+   *  id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
    * peso:double
