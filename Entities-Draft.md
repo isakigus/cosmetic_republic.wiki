@@ -45,7 +45,7 @@ _Nota: no usar plurales para los nombres_
    * nombre (String)
 
 7. Aceite
-   * id:int
+   *  id:int
    * nombre:String
    * propiedadCosmetica:List<PropiedadCosmetica>
    * comentario:String
