@@ -54,12 +54,13 @@ _FK: Foreing Key_
    * precio:List<precio> <- precio ingrediente relación temporal
 
 DESDE AUI HASTA ABAJO SON INGREDIENTES POR ESO HEREDAN DE ESTA ENTIDAD
+
 7. Aceite (no es un producto? o ingrdiente?)(Si,claro es un ingrediente,hereda de ingrediente)
-   * id:int
-   * nombre:String
-   * propiedadCosmetica:List<PropiedadCosmetica>
-   * comentario:String
-   * peso:double
+   *  id:int
+   *  nombre:String
+   *  propiedadCosmetica:List<PropiedadCosmetica>
+   *  comentario:String
+   *  peso:double
 
 8. Colorante (no es un ingrediente?)
    * id:int
