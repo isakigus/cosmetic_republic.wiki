@@ -78,19 +78,19 @@ DESDE AUI HASTA ABAJO SON INGREDIENTES POR ESO HEREDAN DE ESTA ENTIDAD
    * comentario:String
 
 10. PrincipioActivo (no es un ingrediente?)
-   * id:int
-   * nombre:String
-   * propiedadCosmetica:List<PropiedadCosmetica>
-   * peso:double
-   * comentario:String
-   * solubleEn:String  <- (no es una propiedad cosmética?)
+   *  id:int
+   *  nombre:String
+   *  propiedadCosmetica:List<PropiedadCosmetica>
+   *  peso:double
+   *  comentario:String
+   *  solubleEn:String  <- (no es una propiedad cosmética?)
  
 11. Aroma (no es un ingrediente?)
-   * id:int
-   * nombre:String
-   * propiedadCosmetica:List<PropiedadCosmetica>
-   * peso:double (los aromas pesan??)
-   * comentario:String
+   *  id:int
+   *  nombre:String
+   *  propiedadCosmetica:List<PropiedadCosmetica>
+   *  peso:double (los aromas pesan??)
+   *  comentario:String
 
 12. AceiteEsencial (no es un ingrediente?)
    * id:int
