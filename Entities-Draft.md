@@ -44,9 +44,9 @@ _FK: Foreing Key_
    * nombre:String
    * ingrediente:List<ingrediente> 
 
-Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene una sinergia. Una sinergia es un profucto que puede ser ingrediente
+Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene una sinergia. Una sinergia es un producto que puede ser ingrediente
 
-   * todo puede ser agregado, ingrdintes y productos a productos
+   * todo puede ser agregado, ingredientes y productos a productos
 
 
 ## Queries
