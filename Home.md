@@ -10,7 +10,7 @@ Crear una interfaz web donde se pueda insertar los datos y consultarlos.
 
 
 ## Objetivos app - análisis funcional
-
+* Posibilitar CRUD en la bbdd tanto de ingredientes, como productos, como recetas.
 * Persistir productos de cosmetica,los ingredientes que los componen y las recetas.
 * Facilitar la busqueda por nombre o propiedades del producto o ingrediente.
 * Facilitar la visualizacion de todos los productos o ingredientes de la bbdd.
