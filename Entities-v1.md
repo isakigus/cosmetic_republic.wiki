@@ -20,26 +20,22 @@ _FK: Foreing Key_
 2. Ingrediente extends elementoCosmetico
    * id:int
    * categoriaIngrediente: enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, ...)
-   * propiedadIngrediente: List<PropiedadIngrediente> 
+   * PropiedadCosmetica: List<PropiedadCosmetica> 
    * product: Producto (nullable)
 
-3. PropiedadIngrediente
+3. PropiedadCosmetica
    * id:int
    * nombre:String
 
-4. PropiedadCosmetica
+4. CategoriaCosmetica
    * id:int
    * nombre:String
 
-5. CategoriaCosmetica
+5. CategoriaIngrediente
    * id:int
    * nombre:String
 
-6. CategoriaIngrediente
-   * id:int
-   * nombre:String
-
-7. Tienda
+6. Tienda
    * id:int
    * nombre:String
    * ingrediente:List<ingrediente> 
