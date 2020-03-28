@@ -4,7 +4,7 @@ _FK: Foreing Key_
 
 ## Entidades
 
-0. elementoCosmetico
+0. elementoCosmetico (abstracta)
    * peso:double (en gramos) 
    * nombre:String
    * propiedadCosmetica:List<propiedadCosmetica>
@@ -19,8 +19,8 @@ _FK: Foreing Key_
   
 2. Ingrediente extends elementoCosmetico
    * id:int
-   * CategoriaIngrediente: enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, ...)
-   * PropiedadIngrediente: List<PropiedadIngrediente> 
+   * categoriaIngrediente: enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, ...)
+   * propiedadIngrediente: List<PropiedadIngrediente> 
    * product: Producto (nullable)
 
 3. PropiedadIngrediente
@@ -35,11 +35,11 @@ _FK: Foreing Key_
    * id:int
    * nombre:String
 
-5. CategoriaIngrediente
+6. CategoriaIngrediente
    * id:int
    * nombre:String
 
-5. Tienda
+7. Tienda
    * id:int
    * nombre:String
    * ingrediente:List<ingrediente> 
@@ -57,14 +57,10 @@ Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene u
 
     select product from Product where categoriaCosmetica like 'input'
 
-      -> subquery or join con 3.1
 
  2. select ingrediente from Ingrediente where name like 'input'
 
     select ingrediente from Ingrediente where propiedaCosmetica like 'input'
-
-      -> subquery or join con 3.2
-
- 3. select receta from Receta where productId like 'input' <- sacamos ingredientes ratio con ingredientes
     
-    select receta from Receta where ingredienteId like 'input' <- sacamos productos con ingredientes
+    select ingrediente from Ingrediente where categoriaIngrediente like 'input'
+
