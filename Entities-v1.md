@@ -23,6 +23,9 @@ _FK: Foreing Key_
    * PropiedadCosmetica: List<PropiedadCosmetica> 
    * product: Producto (nullable)
 
+3. Receta 
+   TBD
+
 3. PropiedadCosmetica
    * id:int
    * nombre:String
