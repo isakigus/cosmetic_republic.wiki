@@ -4,26 +4,26 @@ _FK: Foreing Key_
 
 ## Entidades
 
-0. elementoCosmetico (abstracta)
-   * peso:double (en gramos) 
+0. elementoCosmetico (abstracta) 
    * nombre:String
    * propiedadCosmetica:List<propiedadCosmetica>
    * comentario:String (recordatorios custom)
 
 1. Producto extends elementoCosmetico
    * id:int
-   * imagen:blob
+   * imagen:Imagen
+   * etiqueta:Etiqueta
    * categoriaCosmetica:CategoriaCosmetica 
+   * recetas:List<Recetas>
    
 2. Ingrediente extends elementoCosmetico
-   * id:int
-   * porcentajeEnProducto:double 
+   * id:int 
    * categoriaIngrediente: enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, ...)
    * PropiedadCosmetica: List<PropiedadCosmetica> 
    * product: Producto (nullable)
 
 3. Receta 
-   * id
+   * id:int
    * producto:Producto (onetoMany)
    * ingredientes:List<Ingrediente> <- (yo meteria esto en receta, asi se desacoplan las entidades)(El producto es el que tiene los ingredientes, la recta solo los pinta de una u otra manera)
    * etiqueta:blob
@@ -49,6 +49,15 @@ _FK: Foreing Key_
 8. Tienda
    * id:int
    * nombre:String
+
+9. Etiqueta
+   * id:int
+   * producto:Producto
+
+10. Imagen
+   * id:int
+   * producto:Producto
+
 
 Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene una sinergia. Una sinergia es un producto que puede ser ingrediente
 
