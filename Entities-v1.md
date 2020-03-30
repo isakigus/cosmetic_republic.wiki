@@ -17,6 +17,7 @@ _FK: Foreing Key_
    
 2. Ingrediente extends elementoCosmetico
    * id:int
+   * porcentajeEnProducto:double 
    * categoriaIngrediente: enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, ...)
    * PropiedadCosmetica: List<PropiedadCosmetica> 
    * product: Producto (nullable)
