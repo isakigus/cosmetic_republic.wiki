@@ -20,13 +20,20 @@ MVC
 
 ## Casos de uso (lo que va a hacer el usuarie)
 
-* Posibilitar CRUD en la bbdd tanto de ingredientes, como productos.
-* Persistir productos de cosmetica y los ingredientes que los componen.
-* Facilitar la busqueda por nombre o propiedades del producto o ingrediente.
-* Facilitar la visualizacion de todos los productos o ingredientes de la bbdd.
-* Calcular la receta en % o en gramos.
-* Guardar la etiqueta, si la hay junto a la receta.
-* Guardar la fotografia, si la hay junto a la receta.
+* Posibilitar CRUD en la bbdd de productos
+* Posibilitar CRUD en la bbdd de ingredientes
+* Buscar productos o ingredientes por nombre o propiedades
+* Listar productos de la bbdd
+* Listar ingredientes de la bbdd
+* Listar tiendas de la bbdd
+* Ver detalle producto
+* Ver detalle ingrediente
+* Calcular la receta de un producto en % o en gramos
+* Guardar etiquetas de producto
+* Guardar fotografias de producto
+* Posibilitar CRUD propiedadesCosmeticas, Tiendas, Categorias
+* Añadir/modificar/borrar ingredientes a receta
+* Añadir/modificar/borrar precios a ingredientes
 
 
 ## Técnologias escogidas
