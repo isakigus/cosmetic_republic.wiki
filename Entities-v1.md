@@ -6,58 +6,50 @@ _FK: Foreing Key_
 
 0. elementoCosmetico (abstracta) 
    * nombre:String
-   * propiedadCosmetica:List<propiedadCosmetica>
+   * propiedadesCosmeticas:List<propiedadCosmetica>
    * comentario:String (recordatorios custom)
 
 1. Producto extends elementoCosmetico
    * id:int
-   * imagen:Imagen
-   * etiqueta:Etiqueta
-   * categoriaCosmetica:CategoriaCosmetica 
-   * recetas:List<Recetas>
+   * imagenes:List<ImagenProducto> 
+   * etiquetas:List<Etiqueta>
+   * categoriaCosmetica:CategoriaCosmetica (Crema, Gel, Sinergia, Serum, Jabón, etc)
+   * recetas:List<Receta>
    
 2. Ingrediente extends elementoCosmetico
    * id:int 
-   * categoriaIngrediente: enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, ...)
-   * PropiedadCosmetica: List<PropiedadCosmetica> 
-   * product: Producto (nullable)
+   * categoriaIngrediente: CategoriaIngrediente (enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, Sinergia, Producto ...))
+   * producto: Producto (nullable)
 
-3. Receta 
-   * id:int
-   * producto:Producto (onetoMany)
-   * ingredientes:List<Ingrediente> <- (yo meteria esto en receta, asi se desacoplan las entidades)(El producto es el que tiene los ingredientes, la recta solo los pinta de una u otra manera)
-   * etiqueta:blob
+3. IngredienteReceta:
+   * ingrediente:Ingrediente
+   * receta:Receta
+   * porcentaje:double
 
-4.Precio
-   id
-   ingrediente
-   tienda
-   startDateTime
-  
-5. PropiedadCosmetica
-   * id:int
-   * nombre:String
-
-6. CategoriaCosmetica
-   * id:int
-   * nombre:String
-
-7. CategoriaIngrediente
-   * id:int
-   * nombre:String
-
-8. Tienda
-   * id:int
-   * nombre:String
-
-9. Etiqueta
+4. Receta 
    * id:int
    * producto:Producto
+   * ingredientes:List<IngredienteReceta>
 
-10. Imagen
+5.Precio
+   id:int
+   ingrediente:Ingrediente
+   tienda:Tienda
+   fechaCreacion:Datetime
+
+5. AtributoCosmetico
+   * id:int
+   * nombre:String
+   * tipo:Enum(PropiedadCosmetica, CategoriaCosmetica, CategoriaIngrediente, Tienda)
+
+6. Imagen
    * id:int
    * producto:Producto
+   * imagen:blob
 
+7. ImagenProducto extends Imagen
+ 
+8. EtiquetaProducto extends Imagen
 
 Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene una sinergia. Una sinergia es un producto que puede ser ingrediente
 
