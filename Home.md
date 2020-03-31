@@ -14,27 +14,83 @@ Crear una interfaz web donde se pueda insertar los datos y consultarlos.
 
 ## Componentes app
 
+   ## Entidades
+
+0. elementoCosmetico (abstracta) 
+   * nombre:String
+   * propiedadesCosmeticas:List<propiedadCosmetica>
+   * comentario:String (recordatorios custom)
+
+1. Producto extends elementoCosmetico
+   * id:int
+   * imagenes:List<ImagenProducto> 
+   * etiquetas:List<Etiqueta>
+   * categoriaCosmetica:CategoriaCosmetica (Crema, Gel, Sinergia, Serum, Jabón, etc)
+   * recetas:List<Receta>
+   
+2. Ingrediente extends elementoCosmetico
+   * id:int 
+   * categoriaIngrediente: CategoriaIngrediente (enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, Sinergia, Producto ...))
+   * producto: Producto (nullable)
+
+3. IngredienteReceta:
+   * ingrediente:Ingrediente
+   * receta:Receta
+   * porcentaje:double
+
+4. Receta 
+   * id:int
+   * producto:Producto
+   * ingredientes:List<IngredienteReceta>
+
+5.Precio
+   id:int
+   ingrediente:Ingrediente
+   tienda:Tienda
+   fechaCreacion:Datetime
+
+5. AtributoCosmetico
+   * id:int
+   * nombre:String
+   * tipo:Enum(PropiedadCosmetica, CategoriaCosmetica, CategoriaIngrediente, Tienda)
+
+6. Imagen
+   * id:int
+   * producto:Producto
+   * imagen:blob
+
+7. ImagenProducto extends Imagen
+ 
+8. EtiquetaProducto extends Imagen
+
+Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene una sinergia. Una sinergia es un producto que puede ser ingrediente
+
+   * todo puede ser agregado, ingredientes y productos a productos
+
+
 ## Arquitectura.
 
 MVC
 
 ## Casos de uso (lo que va a hacer el usuarie)
 
-* Posibilitar CRUD en la bbdd de productos
-* Posibilitar CRUD en la bbdd de ingredientes
-* Buscar productos o ingredientes por nombre o propiedades
-* Listar productos de la bbdd
-* Listar ingredientes de la bbdd
-* Listar tiendas de la bbdd
-* Ver detalle producto
-* Ver detalle ingrediente
-* Calcular la receta de un producto en % o en gramos
-* Guardar etiquetas de producto
-* Guardar fotografias de producto
-* Posibilitar CRUD propiedadesCosmeticas, Tiendas, Categorias
-* Añadir/modificar/borrar ingredientes a receta
-* Añadir/modificar/borrar precios a ingredientes
-
+* Posibilitar CRUD de:
+  * Productos.
+  * Ingredientes.
+  * Propiedades cosmeticas. 
+  * Tiendas. 
+  * Categorias.
+* Buscar productos o ingredientes por nombre o propiedades.
+* Listar productos de la bbdd.
+* Listar ingredientes de la bbdd.
+* Listar tiendas de la bbdd.
+* Ver detalle producto.
+* Ver detalle ingrediente.
+* Calcular la receta de un producto en % o en gramos.
+* Añadir/borrar etiquetas de producto.
+* Añadir/borrar fotografias de producto.
+* Añadir/modificar/borrar ingredientes a receta.
+* Añadir/modificar/borrar precios a ingredientes.
 
 ## Técnologias escogidas
 
