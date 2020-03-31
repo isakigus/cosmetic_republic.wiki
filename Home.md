@@ -14,7 +14,7 @@ Crear una interfaz web donde se pueda insertar los datos y consultarlos.
 
 ## Componentes app
 
-   ## Entidades
+   Entidades
 
 0. elementoCosmetico (abstracta) 
    * nombre:String
