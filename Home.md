@@ -44,10 +44,10 @@ Crear una interfaz web donde se pueda insertar los datos y consultarlos.
    * ingredientes:List<IngredienteReceta>
 
 5.Precio
-   id:int
-   ingrediente:Ingrediente
-   tienda:Tienda
-   fechaCreacion:Datetime
+   * id:int
+   * ingrediente:Ingrediente
+   * tienda:Tienda
+   * fechaCreacion:Datetime
 
 5. AtributoCosmetico
    * id:int
