@@ -71,3 +71,4 @@ Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene u
     
     select ingrediente from Ingrediente where categoriaIngrediente like 'input'
 
+
