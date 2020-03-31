@@ -43,25 +43,25 @@ Crear una interfaz web donde se pueda insertar los datos y consultarlos.
    * producto:Producto
    * ingredientes:List<IngredienteReceta>
 
-5.Precio
+5. Precio
    * id:int
    * ingrediente:Ingrediente
    * tienda:Tienda
    * fechaCreacion:Datetime
 
-5. AtributoCosmetico
+6. AtributoCosmetico
    * id:int
    * nombre:String
    * tipo:Enum(PropiedadCosmetica, CategoriaCosmetica, CategoriaIngrediente, Tienda)
 
-6. Imagen
+7. Imagen
    * id:int
    * producto:Producto
    * imagen:blob
 
-7. ImagenProducto extends Imagen
+8. ImagenProducto extends Imagen
  
-8. EtiquetaProducto extends Imagen
+9. EtiquetaProducto extends Imagen
 
 Nota: Sinergia, es la mezcla de aceites esenciales o aromas, un producto tiene una sinergia. Una sinergia es un producto que puede ser ingrediente
 
