@@ -40,7 +40,7 @@ _FK: Foreing Key_
 5. AtributoCosmetico
    * id:int
    * nombre:String
-   * tipo:Enum(PropiedadCosmetica, CategoriaCosmetica, CategoriaIngrediente, Tienda)
+   * clase:Enum(PropiedadCosmetica, CategoriaCosmetica, CategoriaIngrediente, Tienda)
 
 6. Imagen
    * id:int
