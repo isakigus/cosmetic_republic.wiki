@@ -31,7 +31,7 @@ _FK: Foreing Key_
    * producto:Producto
    * ingredientes:List<IngredienteReceta>
 
-5.Precio
+5. Precio
   *  id:int
   * ingrediente:Ingrediente
   *  tienda:Tienda
