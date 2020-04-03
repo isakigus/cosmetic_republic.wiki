@@ -21,7 +21,7 @@ _FK: Foreing Key_
    * categoriaIngrediente: CategoriaIngrediente (enum (Aceite, Colorante, Alcali, PrincipioActivo, Aroma, AceiteEsencial, Sinergia, Producto ...))
    * producto: Producto (nullable)
 
-3. IngredienteReceta:
+3. IngredienteReceta
    * ingrediente:Ingrediente
    * receta:Receta
    * porcentaje:double
